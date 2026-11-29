@@ -1,8 +1,8 @@
 # KorenKrita Skills
 
-精选通用 AI Agent 技能集（单列表 `core` 插件，共 10 个技能），原生支持 **Claude Code**、**Cursor**、**Codex** 和 **Pi** 四个宿主，并保留自动上游同步与补丁引擎。
+精选通用 AI Agent 技能集（单列表 `core` 插件，共 11 个技能），原生支持 **Claude Code**、**Cursor**、**Codex** 和 **Pi** 四个宿主，并保留自动上游同步与补丁引擎。
 
-## 包含技能（10 个）
+## 包含技能（11 个）
 
 | 技能 | 来源 | 用途 |
 |---|---|---|
@@ -11,6 +11,7 @@
 | `prototype` | `mattpocock/skills` | 写代码前制作复杂逻辑状态机沙盒或 UI 变体原型 |
 | `razor` | `hylarucoder/hai-stack` (去绑定补丁) | 奥卡姆剃刀审计需求、架构、状态机与抽象冗余 |
 | `mit-design` | 本仓自研 | MIT 公理设计矩阵（FR × DP）架构体检与可改度分级 |
+| `tla-audit` | 本仓自研 | 挖掘显式/隐式状态机、用 TLA+/TLC 穷举反例并真机复现验证 |
 | `i-have-adhd` | `ayghri/i-have-adhd` | ADHD 友好输出格式：结论先行、分步编号、防跑偏 |
 | `award-tier-web-design` | 本仓自研 | 获奖级（Awwwards / FWA）落地页视觉设计与截图自检 |
 | `frontend-design` | Anthropic (`Apache-2.0`) | 高辨识度通用前端界面与排版设计规范 |
@@ -57,7 +58,7 @@ npm run sync                # 手动检查上游变更（日常由 GitHub Action
 
 ### 目录结构
 
-- `plugins/core/skills/` — 全部 10 个技能目录
+- `plugins/core/skills/` — 全部 11 个技能目录
 - `marketplace.yaml` — 单一市场元数据真源
 - `sources.yaml` / `overrides.yaml` / `.sync-state.json` — 上游同步源、声明式补丁与状态锁定
 - `scripts/` — 同步引擎（`sync.ts`、`patch-engine.ts`）与多宿主清单生成器（`build-marketplace.ts`、`marketplace-generator.ts`）

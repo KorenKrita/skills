@@ -92,6 +92,10 @@ skills:
 
   # ─── Locally maintained / vendored skills (6) ─────────────────────────────
 
+  tla-audit:
+    ownership: local
+    plugin: core
+
   mit-design:
     ownership: local
     plugin: core
