@@ -7,7 +7,7 @@
     ]
   },
   "writing-for-agents": {
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "9d775f407fb793553675fbe2c12749c89263825d",
     "files": [
       "SKILL-MECHANICS.md",
       "SKILL.md",
@@ -15,7 +15,7 @@
     ]
   },
   "prototype": {
-    "sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+    "sha": "9d775f407fb793553675fbe2c12749c89263825d",
     "files": [
       "LOGIC.md",
       "SKILL.md",
