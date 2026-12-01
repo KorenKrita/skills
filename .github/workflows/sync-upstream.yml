@@ -2,7 +2,7 @@ name: 同步上游 Skill
 
 on:
   schedule:
-    - cron: "0 3 * * *" # 每天 UTC 3:00（北京时间 11:00）
+    - cron: "23 19 * * 3" # 每周三 UTC 19:23（北京时间周四 03:23）
   workflow_dispatch:
 
 permissions:
