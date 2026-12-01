@@ -4,7 +4,7 @@
 # - Locally owned or vendored skills specify `ownership: local` and `plugin: core` (not synced by scripts/sync.ts).
 
 skills:
-  # ─── Upstream-synced skills (5) ───────────────────────────────────────────
+  # ─── Upstream-synced skills (6) ───────────────────────────────────────────
 
   grill-me:
     source: { repo: mattpocock/skills, path: skills/productivity/grilling, ref: main }
@@ -89,6 +89,13 @@ skills:
       - type: set_frontmatter
         field: description
         value: 'Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, and make wins visible. Use when the user says they have ADHD, asks for ADHD-friendly formatting, or wants this mode enabled; it stays on until they say "stop adhd mode".'
+
+  # Upstream packages only SKILL.md; LICENSE is retained locally from the repository root.
+  socratic-tutor:
+    source: { repo: janestreet/agent_skills, path: socratic-tutor, ref: master }
+    plugin: core
+    patches:
+      - { type: set_frontmatter, field: name, value: socratic-tutor }
 
   # ─── Locally maintained / vendored skills (6) ─────────────────────────────
 

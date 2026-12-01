@@ -13,9 +13,9 @@ metadata:
 plugins:
   - name: core
     displayName: KorenKrita Core Skills
-    version: "1.0.3"
+    version: "1.0.4"
     source: "./plugins/core"
-    description: 精选通用 Agent 技能：深度追问、公理设计体检、TLA+ 状态机审计、奥卡姆剃刀、交互原型、面向 Agent 写作、ADHD 友好输出与前端视觉设计
+    description: 精选通用 Agent 技能：深度追问、苏格拉底式私教、公理设计体检、TLA+ 状态机审计、奥卡姆剃刀、交互原型、面向 Agent 写作、ADHD 友好输出与前端视觉设计
     strict: false
     category: productivity
     keywords:
@@ -25,3 +25,4 @@ plugins:
       - frontend
       - prototyping
       - adhd
+      - learning

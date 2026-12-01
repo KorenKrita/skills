@@ -13,3 +13,8 @@ sources:
     url: https://github.com/ayghri/i-have-adhd
     license: MIT
     description: ADHD-friendly output formatting skill
+
+  - repo: janestreet/agent_skills
+    url: https://github.com/janestreet/agent_skills
+    license: MIT
+    description: Jane Street's agent skills (socratic-tutor)

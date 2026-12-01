@@ -1,12 +1,13 @@
 # KorenKrita Skills
 
-精选通用 AI Agent 技能集（单列表 `core` 插件，共 11 个技能），原生支持 **Claude Code**、**Cursor**、**Codex** 和 **Pi** 四个宿主，并保留自动上游同步与补丁引擎。
+精选通用 AI Agent 技能集（单列表 `core` 插件，共 12 个技能），原生支持 **Claude Code**、**Cursor**、**Codex** 和 **Pi** 四个宿主，并保留自动上游同步与补丁引擎。
 
-## 包含技能（11 个）
+## 包含技能（12 个）
 
 | 技能 | 来源 | 用途 |
 |---|---|---|
 | `grill-me` | `mattpocock/skills` (`grilling` 改名) | 沿决策树逐轮深度追问，压测方案与边界 |
+| `socratic-tutor` | `janestreet/agent_skills` | 严格苏格拉底式私教：摸底分级、0–5 技能图、间隔复习与终考 |
 | `writing-for-agents` | `mattpocock/skills` | 编写高质量 `AGENTS.md` 与 Skill 的结构化指南 |
 | `prototype` | `mattpocock/skills` | 写代码前制作复杂逻辑状态机沙盒或 UI 变体原型 |
 | `razor` | `hylarucoder/hai-stack` (去绑定补丁) | 奥卡姆剃刀审计需求、架构、状态机与抽象冗余 |
@@ -58,7 +59,7 @@ npm run sync                # 手动检查上游变更（日常由 GitHub Action
 
 ### 目录结构
 
-- `plugins/core/skills/` — 全部 11 个技能目录
+- `plugins/core/skills/` — 全部 12 个技能目录
 - `marketplace.yaml` — 单一市场元数据真源
 - `sources.yaml` / `overrides.yaml` / `.sync-state.json` — 上游同步源、声明式补丁与状态锁定
 - `scripts/` — 同步引擎（`sync.ts`、`patch-engine.ts`）与多宿主清单生成器（`build-marketplace.ts`、`marketplace-generator.ts`）
