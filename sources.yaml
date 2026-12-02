@@ -18,3 +18,8 @@ sources:
     url: https://github.com/janestreet/agent_skills
     license: MIT
     description: Jane Street's agent skills (socratic-tutor)
+
+  - repo: DannyMac180/skills
+    url: https://github.com/DannyMac180/skills
+    license: MIT
+    description: Dan McAteer's Attention Heads agent skills (be-ambitious, be-delusional, move-37)
