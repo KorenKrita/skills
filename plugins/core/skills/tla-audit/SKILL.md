@@ -9,6 +9,8 @@ Expose illegal state combinations, lost updates, stale-callback races, and lifec
 
 Read-only by default. Leave the target repository untouched; put all `.tla`/`.cfg` files, `tla2tools.jar`, and repro scripts under `/tmp/tla-audit-<slug>/` and delete that scratch directory when finished. Treat TLA+ as a disposable lens — verified bugs become ordinary regression tests when fixed, not long-lived specs that drift from code.
 
+**Scope boundary (TLA+ vs. informal proof)**: Use TLA+ for multi-actor, async, or multi-process state interleavings (races, lost updates, stale callbacks, crash/abort windows) where state combinations exceed intuition. For single-threaded logic, validators, parsers, permission gates, or arithmetic/type invariants, prefer a direct informal correctness proof + minimal PoC (state the invariant and required lemmas, then turn any assumption the code fails to discharge into a concrete counterexample) instead of forcing the logic into a finite-state model.
+
 ## Workflow
 
 ### Step 1: Inventory Every State Machine
@@ -24,6 +26,7 @@ For each selected machine, write one `.tla` + `.cfg` pair in `/tmp/tla-audit-<sl
 - **Model the code, not the intention**: Include missing guards, non-atomic gaps across `await` boundaries, stale event callbacks, crash/abort windows, and flags forgotten on error paths. Annotate each variable and action with its exact `file:line`.
 - **Keep state spaces tight**: Use small finite bounds (2–3 actors, IDs, or epochs; bounded counters `<= 3`) so TLC finishes in seconds.
 - **State sharp invariants**: Encode safety properties (mutual exclusion, no stale handle clobbering a live handle, no stale hash committed, no lost committed data) and progress checks (no permanent self-disabling timer, no crash deadlock).
+- **Do not let modeling delay a known bug**: If reading the code during Step 1 or Step 2 already exposes a concrete logic flaw, stop modeling and immediately run a minimal runtime repro against the real code rather than forcing an already-spotted bug through TLA+ first.
 
 For Java/TLC setup, minimal `.tla`/`.cfg` templates, and bounding tips, read [`references/tlc-setup.md`](references/tlc-setup.md).
 
