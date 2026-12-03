@@ -119,7 +119,7 @@ skills:
     exclude_files:
       - README.md
 
-  # ─── Locally maintained / vendored skills (6) ─────────────────────────────
+  # ─── Locally maintained / vendored skills (5) ─────────────────────────────
 
   tla-audit:
     ownership: local
@@ -141,12 +141,6 @@ skills:
       path: skills/frontend-design
       license: Apache-2.0; LICENSE.txt retained alongside SKILL.md
 
-  gemini-frontend-design:
-    ownership: local
-    plugin: core
-    provenance:
-      origin: Google Gemini frontend-design guide
-      license: Apache-2.0
 
   typesafe-ai:
     ownership: local
