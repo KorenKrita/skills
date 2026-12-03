@@ -7,7 +7,7 @@
     ]
   },
   "writing-for-agents": {
-    "sha": "9d775f407fb793553675fbe2c12749c89263825d",
+    "sha": "58af1d77d729302e277e034758973e42561a63f8",
     "files": [
       "SKILL-MECHANICS.md",
       "SKILL.md",
@@ -15,7 +15,7 @@
     ]
   },
   "prototype": {
-    "sha": "9d775f407fb793553675fbe2c12749c89263825d",
+    "sha": "58af1d77d729302e277e034758973e42561a63f8",
     "files": [
       "LOGIC.md",
       "SKILL.md",
@@ -33,7 +33,7 @@
     ]
   },
   "i-have-adhd": {
-    "sha": "bc3cc3caab7f4c296ac1fc8ad6b36797bee03825",
+    "sha": "08ef2113990e2578f5f3097763211f0d53dc0f87",
     "files": [
       "SKILL.md",
       "agents/gemini.toml",
