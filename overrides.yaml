@@ -4,7 +4,7 @@
 # - Locally owned or vendored skills specify `ownership: local` and `plugin: core` (not synced by scripts/sync.ts).
 
 skills:
-  # ─── Upstream-synced skills (9) ───────────────────────────────────────────
+  # ─── Upstream-synced skills (10) ──────────────────────────────────────────
 
   grill-me:
     source: { repo: mattpocock/skills, path: skills/productivity/grilling, ref: main }
@@ -107,6 +107,13 @@ skills:
 
   be-delusional:
     source: { repo: DannyMac180/skills, path: be-delusional, ref: main }
+    plugin: core
+    patches: []
+    exclude_files:
+      - README.md
+
+  be-superintelligent:
+    source: { repo: DannyMac180/skills, path: be-superintelligent, ref: main }
     plugin: core
     patches: []
     exclude_files:

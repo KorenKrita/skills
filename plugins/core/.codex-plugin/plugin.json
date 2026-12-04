@@ -1,6 +1,6 @@
 {
   "name": "core",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "精选通用 Agent 技能：深度追问、破局思路与需求拔高、苏格拉底式私教、公理设计体检、TLA+ 状态机审计、奥卡姆剃刀、交互原型、面向 Agent 写作、ADHD 友好输出与前端视觉设计",
   "author": {
     "name": "KorenKrita",
