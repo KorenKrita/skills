@@ -1,6 +1,6 @@
 ---
 name: award-tier-web-design
-description: Build or polish a web page to award-tier visual quality (Awwwards / Webby / FWA level) with a screenshot-driven self-review loop over typography, whitespace, hierarchy, color, motion, micro-interaction, responsive layout and originality. Use when the user asks for a landing page, marketing or product site, portfolio, showcase page, or visual polish of an existing page — 做落地页、官网、作品集、展示页、页面视觉打磨、做得高级一点、拿奖级别的设计. Not for internal admin forms or backend work unless the user asks for visual polish.
+description: "Build or visually polish landing pages, portfolios and product sites to Awwwards / Webby / FWA quality with screenshot review. 做官网、落地页、作品集、展示页、拿奖级别、页面视觉打磨。Not admin forms unless polish requested."
 ---
 
 # Award-tier web design

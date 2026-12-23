@@ -1,6 +1,6 @@
 ---
 name: mit-design
-description: Audits a real codebase or architecture proposal using MIT Axiomatic Design (FRs × DPs design matrix), reorders rows and columns to find irreducible coupling, and explicitly classifies what is easy to refactor, what should NOT be changed (healthy lower-triangular foundations, clean diagonal modules, intentional feedback loops, low-churn pragmatism), and what is high-risk coupled core. Use when the user asks for MIT设计, mit-design, 公理设计, 设计矩阵, 下三角, 对角阵, 架构体检, 耦合分析, 看看好不好改, 哪些不适合改, 哪些好改, 海盗船架构, or in English "axiomatic design", "design matrix", "coupling audit", "FR DP matrix", or wants to check module boundaries before starting a new project or refactoring.
+description: "MIT Axiomatic Design audit: FR × DP matrix, reorder coupling, explain what to refactor or leave alone. MIT设计、公理设计、设计矩阵、下三角、对角阵、架构体检、耦合分析、好不好改、海盗船架构、模块边界。"
 ---
 
 # Axiomatic Design Audit & Changeability Map

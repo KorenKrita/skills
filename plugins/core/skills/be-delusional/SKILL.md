@@ -1,17 +1,6 @@
 ---
 name: be-delusional
-description: >
-  Take any task or improvement idea and push the target by an order of
-  magnitude—turning tame, incremental prompts into aggressive, concrete,
-  verifiable asks in the spirit of Lauren Tan's (@poteto) "your prompts should
-  feel a little delusional." Names the modest ceiling baked into the request,
-  escalates the target by 10x–100x (or to radical subtraction, total
-  systematization, or formal proof) paired with a hard invariant and an
-  objective proof bar, then rewrites the prompt and stops for approval.
-  USE WHEN: /be-delusional, "be delusional", "10x this", "100x this prompt",
-  "push this way harder", "make this prompt more aggressive", "order of
-  magnitude version". NOT FOR: routine mechanical edits, unrelated feature
-  bloat/scope creep, or tasks where a minimal conservative patch is required.
+description: "/be-delusional: rewrite one improvement target into a measurable 10×–100× goal, preserve invariants, stop for approval. Triggers: be delusional, push this way harder, 10x this, 100x, 数量级挑战。Not scope expansion, routine fixes or tone polish."
 ---
 
 # Be delusional

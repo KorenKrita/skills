@@ -1,6 +1,6 @@
 ---
 name: razor
-description: "Audits whether each requirement, workflow step, role, field, state, module, layer, abstraction, or rule deserves to exist and returns a razor verdict: a Keep/Merge/Defer/Delete/Replace/Prove-first classification of every concept, the strongest survival argument for anything cut, and a concrete cut/proof list. Use whenever the user wants to apply Occam's razor, simplify or trim a PRD / architecture / workflow / data model / state machine, challenge whether something is necessary, or spot fake requirements, premature abstractions, or over-engineering — even if they never say \"razor.\" Trigger on 用奥卡姆剃刀, 剃刀一下, 砍需求, 砍掉没用的东西, 收一收复杂度, 这个字段/状态/模块/分层有必要吗, 这个抽象是不是多余, 是不是伪需求, 是不是过度设计, 这步能不能去掉, 这些角色/状态是不是太多了, and English like \"is this over-engineered\", \"do we really need this layer\", \"this feels bloated, what can we delete\", \"too many fields\"."
+description: "Apply Occam’s razor to PRDs, architecture, workflows, roles, fields and states. Challenge over-engineering: what can we delete, merge or defer? 剃刀、砍需求、收一收复杂度、伪需求、过度设计、这一步有必要吗。"
 ---
 
 # Hai Razor

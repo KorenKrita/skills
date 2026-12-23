@@ -1,6 +1,6 @@
 ---
 name: tla-audit
-description: Finds explicit and implicit state machines in a real codebase, model-checks their invariants with TLC (TLA+) in a temporary workspace, and confirms every counterexample with a real runtime repro before reporting. Use when the user asks to audit state machines, find hidden lifecycle/concurrency/race bugs, model-check a codebase with TLA+, or hunt illegal state combinations — trigger on 状态机审计, 隐式状态机, TLA+检查, 模型检测, 跑一遍TLA, "state machine audit", "implicit state machines", "TLA+", "model check".
+description: "TLA+ / TLC model checking: uncover implicit state machines, race and lifecycle bugs; confirm counterexamples in the real runtime. 状态机审计、非法状态、隐式状态机、模型检测、跑一遍TLA。"
 ---
 
 # TLA+ State Machine Audit

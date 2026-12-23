@@ -31,11 +31,9 @@ skills:
     plugin: core
     patches:
       - { type: set_frontmatter, field: name, value: razor }
-      # Upstream 9b1f8c8 shortened the description and embedded hai-prd/hai-architecture routes in it;
-      # keep the fuller trigger-rich description locally.
       - type: set_frontmatter
         field: description
-        value: 'Audits whether each requirement, workflow step, role, field, state, module, layer, abstraction, or rule deserves to exist and returns a razor verdict: a Keep/Merge/Defer/Delete/Replace/Prove-first classification of every concept, the strongest survival argument for anything cut, and a concrete cut/proof list. Use whenever the user wants to apply Occam''s razor, simplify or trim a PRD / architecture / workflow / data model / state machine, challenge whether something is necessary, or spot fake requirements, premature abstractions, or over-engineering — even if they never say "razor." Trigger on 用奥卡姆剃刀, 剃刀一下, 砍需求, 砍掉没用的东西, 收一收复杂度, 这个字段/状态/模块/分层有必要吗, 这个抽象是不是多余, 是不是伪需求, 是不是过度设计, 这步能不能去掉, 这些角色/状态是不是太多了, and English like "is this over-engineered", "do we really need this layer", "this feels bloated, what can we delete", "too many fields".'
+        value: "Apply Occam’s razor to PRDs, architecture, workflows, roles, fields and states. Challenge over-engineering: what can we delete, merge or defer? 剃刀、砍需求、收一收复杂度、伪需求、过度设计、这一步有必要吗。"
       - type: replace
         pattern: "For Chinese readers, see `SKILL.zh_CN.md`. The English `SKILL.md` is the execution source of truth.\n\n"
         with: ""
@@ -96,33 +94,48 @@ skills:
     plugin: core
     patches:
       - { type: set_frontmatter, field: name, value: socratic-tutor }
+      - type: set_frontmatter
+        field: description
+        value: "Socratic training to mastery: test prior knowledge, drill weak areas and reassess. Triggers: teach me, quiz me, tutor me, drill me, help me master, 出题摸底、带我练到掌握。Not a one-off explanation."
 
   # Upstream repo root holds MIT LICENSE; exclude per-skill README.md with repo-specific install notes.
   be-ambitious:
     source: { repo: DannyMac180/skills, path: be-ambitious, ref: main }
     plugin: core
-    patches: []
+    patches:
+      - type: set_frontmatter
+        field: description
+        value: "/be-ambitious: rewrite a prompt for deeper expert work, original evidence and verification; stop for approval. Triggers: be ambitious, what would an expert do here, raise the bar, 像顶尖专家那样重写。Not extra features, bigger scope or tone polish."
     exclude_files:
       - README.md
 
   be-delusional:
     source: { repo: DannyMac180/skills, path: be-delusional, ref: main }
     plugin: core
-    patches: []
+    patches:
+      - type: set_frontmatter
+        field: description
+        value: "/be-delusional: rewrite one improvement target into a measurable 10×–100× goal, preserve invariants, stop for approval. Triggers: be delusional, push this way harder, 10x this, 100x, 数量级挑战。Not scope expansion, routine fixes or tone polish."
     exclude_files:
       - README.md
 
   be-superintelligent:
     source: { repo: DannyMac180/skills, path: be-superintelligent, ref: main }
     plugin: core
-    patches: []
+    patches:
+      - type: set_frontmatter
+        field: description
+        value: "/be-superintelligent: rethink an ambitious roadmap with ÷30 constraints and measurable kill criteria. Triggers: be superintelligent, divide by 30, move the machines, why not tomorrow, push this roadmap, IMPOSSIBLE.md, 压缩工期重排任务。Not routine edits or a single metric."
     exclude_files:
       - README.md
 
   move-37:
     source: { repo: DannyMac180/skills, path: move-37, ref: main }
     plugin: core
-    patches: []
+    patches:
+      - type: set_frontmatter
+        field: description
+        value: "/move-37: reframe the underlying problem and seek unconventional alternatives to obvious answers. Stop before implementation. Move 37, what am I missing, rethink my first idea, 跳出惯例、换个思路。Not routine or settled work."
     exclude_files:
       - README.md
 
