@@ -283,6 +283,7 @@ function main(): void {
   const overrides = readOverrides()
   const syncState = readSyncState()
   let updated = false
+  const failedSkills: string[] = []
 
   const plan = planSync(overrides.skills)
 
@@ -399,13 +400,18 @@ function main(): void {
       }
     } catch (e) {
       try { exec("git checkout main") } catch {}
+      deleteLocalBranch(branch)
       cleanPaths([...stagePaths, SYNC_STATE_PATH], forceAddPaths)
-      console.log(`  ❌ PR 创建失败: ${e}`)
+      failedSkills.push(skillName)
+      console.error(`  ❌ PR 创建失败: ${e}`)
     }
   }
 
   if (updated) writeSyncState(syncState)
   exec("npx tsx scripts/build-marketplace.ts")
+  if (failedSkills.length > 0) {
+    throw new Error(`以下 Skill 同步失败 (${failedSkills.length}): ${failedSkills.join(", ")}`)
+  }
   console.log("\n✅ 同步完成")
 }
 
