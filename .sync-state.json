@@ -33,7 +33,7 @@
     ]
   },
   "i-have-adhd": {
-    "sha": "08ef2113990e2578f5f3097763211f0d53dc0f87",
+    "sha": "658a9d0ff51e087300d864d8fa3569426337f997",
     "files": [
       "SKILL.md",
       "agents/gemini.toml",
