@@ -1,6 +1,6 @@
 {
   "grill-me": {
-    "sha": "6f7f7831a625f040a8e06a0e7954826b87ce775a",
+    "sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
     "files": [
       "SKILL.md",
       "agents/openai.yaml"
