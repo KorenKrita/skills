@@ -53,7 +53,8 @@ function formatValue(value: string | boolean | number): string {
   return value
 }
 
-function reassemble(fields: FrontmatterField[], body: string): string {
+function reassemble(fields: FrontmatterField[], body: string, hasFrontmatter = true): string {
+  if (!hasFrontmatter && fields.length === 0) return body
   const fm = fields.map((f) => f.raw).join("\n")
   return `---\n${fm}\n---\n${body}`
 }
@@ -74,7 +75,7 @@ function describePatch(patch: Patch): string {
 }
 
 function applySingle(content: string, patch: Patch): { ok: true; output: string } | { ok: false; msg: string } {
-  const { fields, body } = parseFrontmatter(content)
+  const { hasFrontmatter, fields, body } = parseFrontmatter(content)
 
   switch (patch.type) {
     case "remove_frontmatter": {
@@ -99,7 +100,7 @@ function applySingle(content: string, patch: Patch): { ok: true; output: string 
       if (!body.includes(patch.pattern)) {
         return { ok: false, msg: `未找到匹配文本 "${patch.pattern.slice(0, 60)}"` }
       }
-      return { ok: true, output: reassemble(fields, body.replace(patch.pattern, patch.with)) }
+      return { ok: true, output: reassemble(fields, body.replace(patch.pattern, patch.with), hasFrontmatter) }
     }
 
     case "replace_all": {
@@ -111,7 +112,7 @@ function applySingle(content: string, patch: Patch): { ok: true; output: string 
 
     case "append_content": {
       const normalized = patch.text.replace(/\n+$/, "")
-      return { ok: true, output: reassemble(fields, `${body.trimEnd()}\n\n${normalized}\n`) }
+      return { ok: true, output: reassemble(fields, `${body.trimEnd()}\n\n${normalized}\n`, hasFrontmatter) }
     }
   }
 }

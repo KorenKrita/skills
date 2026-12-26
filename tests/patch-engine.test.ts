@@ -97,6 +97,21 @@ describe("patch-engine", () => {
     })
   })
 
+  describe("files without frontmatter", () => {
+    it("preserves plain YAML files without injecting empty frontmatter on replace/append", () => {
+      const yaml = 'interface:\n  display_name: "Grilling"\n'
+      const replaced = applyPatches(yaml, [
+        { type: "replace", pattern: 'display_name: "Grilling"', with: 'display_name: "Grill Me"' },
+      ])
+      expect(replaced.results[0]!.ok).toBe(true)
+      expect(replaced.final).toBe('interface:\n  display_name: "Grill Me"\n')
+
+      const appended = applyPatches(yaml, [{ type: "append_content", text: "# note" }])
+      expect(appended.results[0]!.ok).toBe(true)
+      expect(appended.final).toBe('interface:\n  display_name: "Grilling"\n\n# note\n')
+    })
+  })
+
   describe("combined patches", () => {
     it("continues applying remaining patches after a failure", () => {
       const patches: Patch[] = [
