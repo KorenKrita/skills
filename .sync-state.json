@@ -1,13 +1,13 @@
 {
   "grill-me": {
-    "sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+    "sha": "558baad362af1352fb24c7998d758ba15ed8d581",
     "files": [
       "SKILL.md",
       "agents/openai.yaml"
     ]
   },
   "writing-for-agents": {
-    "sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+    "sha": "558baad362af1352fb24c7998d758ba15ed8d581",
     "files": [
       "SKILL-MECHANICS.md",
       "SKILL.md",
@@ -15,7 +15,7 @@
     ]
   },
   "prototype": {
-    "sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+    "sha": "558baad362af1352fb24c7998d758ba15ed8d581",
     "files": [
       "LOGIC.md",
       "SKILL.md",
@@ -47,25 +47,25 @@
     ]
   },
   "be-ambitious": {
-    "sha": "5f9885d80fb9eb5a9fb4d28565a0dc3181bb3e09",
+    "sha": "c664d65d44b9a222ff0e928cd814f8627957166e",
     "files": [
       "SKILL.md"
     ]
   },
   "be-delusional": {
-    "sha": "5f9885d80fb9eb5a9fb4d28565a0dc3181bb3e09",
+    "sha": "c664d65d44b9a222ff0e928cd814f8627957166e",
     "files": [
       "SKILL.md"
     ]
   },
   "be-superintelligent": {
-    "sha": "5f9885d80fb9eb5a9fb4d28565a0dc3181bb3e09",
+    "sha": "c664d65d44b9a222ff0e928cd814f8627957166e",
     "files": [
       "SKILL.md"
     ]
   },
   "move-37": {
-    "sha": "5f9885d80fb9eb5a9fb4d28565a0dc3181bb3e09",
+    "sha": "c664d65d44b9a222ff0e928cd814f8627957166e",
     "files": [
       "SKILL.md"
     ]
